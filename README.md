@@ -1,15 +1,15 @@
 # Aureon
 
-Графики, индикаторы и сигналы для Windows и Android.
+Charts, indicators and trade signals for Windows and Android.
 
-[Скачать последнюю версию](https://github.com/Kezyaen/Aureon-Download/releases/latest)
+[Download the latest version](https://github.com/Kezyaen/Aureon-Download/releases/latest)
 
-- **Aureon-Setup**: установка на Windows.
-- **Aureon-Portable**: Windows без установки.
-- **Aureon-Android**: телефон с Android 8 или новее.
+- **Aureon-Setup**: installer for Windows.
+- **Aureon-Portable**: runs on Windows without installing.
+- **Aureon-Android**: for phones with Android 8 or newer.
 
-`release.json` нужен программе для проверки обновлений, скачивать его не надо.
+The app uses `release.json` to check for updates. You do not need to download it.
 
-Windows может предупредить о неизвестном издателе: у файлов пока нет платного сертификата. Скачивайте Aureon только с этой страницы.
+Windows may warn about an unknown publisher, because the files do not have a paid certificate yet. Download Aureon only from this page.
 
-Сигналы не являются финансовым советом.
+Signals are not financial advice.
